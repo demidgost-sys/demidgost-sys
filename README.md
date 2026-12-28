@@ -2,12 +2,12 @@
 
 I study mathematics at TU Graz and tutor maths in Graz, Austria. I’m looking for a **full-time software internship in Austria for summer 2027**. During the semester I can work 8 to 12 hours a week.
 
-[CV in English](https://demid.page/cv/demid-valiullin-en.pdf) · [Lebenslauf auf Deutsch](https://demid.page/cv/demid-valiullin-de.pdf) · [Portfolio](https://demid.page/) · [LinkedIn](https://www.linkedin.com/in/demid-valiullin-ai-python-typescript/)
+[6 TypeScript tests](#matching-scores-by-id) · [CV in English](https://demid.page/cv/demid-valiullin-en.pdf) · [Lebenslauf auf Deutsch](https://demid.page/cv/demid-valiullin-de.pdf) · [Portfolio](https://demid.page/) · [LinkedIn](https://www.linkedin.com/in/demid-valiullin-ai-python-typescript/)
 
 ## Two checks you can try
 
 - **Python and algebra.** [Open the checker](https://demidgost-sys.github.io/shortest-algebraic-rewrite-chains/) and switch from “Shortest chain” to “Illegal shortcut”. Both solutions start and end at the same expressions. Only one follows the rules. [Python source and reproduction steps](https://github.com/demidgost-sys/shortest-algebraic-rewrite-chains#try-the-checker).
-- **TypeScript and testing.** [Run the example below](#matching-scores-by-id). Reorder two rows, drop one, or send the same ID twice. Each case tests a different assumption about the input.
+- **TypeScript and testing.** Two lists can have the same length and still give the wrong student a grade. The example below checks IDs before matching scores.
 
 I defined the research questions and comparison criteria for the algebra work. In my software projects I set acceptance criteria and check results. Codex helped with implementation, tests and analysis.
 
